@@ -1,0 +1,47 @@
+*{
+    margin: 1;
+    padding: 2;
+    
+}
+.portofolio{
+    color: rgb(15, 197, 197);
+}
+.container{
+    background-color: rgb(54, 53, 52);
+    margin: 1px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.data{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    font-size: 15px;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+.skil{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.medsos{
+    display: flex;
+    list-style: none;
+    gap: 20px0;
+}
+.ig{
+    width: 25px;
+}
+.fb{
+    width: 25px;
+}
+.tiktok{
+    width: 25px;
+}
